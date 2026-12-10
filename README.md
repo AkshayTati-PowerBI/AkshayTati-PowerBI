@@ -1,6 +1,6 @@
 ### Hi there, I'm Akshay Tati 👋
 
-🚀 **Data Analyst | Power BI | Python | R | SQL | AI Enthusiast**
+🚀 **Data Analyst | Power BI | Tableau | Python | Snowflake | SQL | AI Enthusiast**
 
 I'm a **Data Analyst with 6+ years of experience** specializing in **Power BI, Python, SQL, and Web APIs**. I have a strong background in **retail industry analytics, process optimization, and financial insights**. Passionate about transforming data into actionable insights to drive efficiency and profitability.
 
